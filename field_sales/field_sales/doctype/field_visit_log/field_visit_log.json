@@ -1,0 +1,415 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "naming_series:",
+ "creation": "2026-12-07 10:56:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "visit_date",
+  "field_executive",
+  "visit_type",
+  "visit_status",
+  "column_break_basic",
+  "prospect",
+  "prospect_name",
+  "industry",
+  "lead_source",
+  "location_section",
+  "area_route",
+  "city",
+  "state",
+  "state_zone",
+  "column_break_contact",
+  "contact_person",
+  "designation",
+  "phone",
+  "email",
+  "meeting_outcome_section",
+  "check_in_time",
+  "check_out_time",
+  "time_spent_min",
+  "demo_given",
+  "column_break_outcome",
+  "outcome",
+  "product_discussed",
+  "potential_need",
+  "qualified_lead",
+  "opportunity_progressed",
+  "opportunity_stage",
+  "followup_expense_section",
+  "next_action",
+  "follow_up_date",
+  "remarks",
+  "column_break_values",
+  "km_travelled",
+  "quote_value",
+  "order_value",
+  "travel_expense",
+  "erp_links_section",
+  "company",
+  "employee",
+  "lead",
+  "column_break_erp",
+  "opportunity",
+  "quotation",
+  "sales_order",
+  "expense_claim"
+ ],
+ "fields": [
+  {
+   "default": "FVL-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "FVL-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "visit_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "field_executive",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Field Executive",
+   "reqd": 1
+  },
+  {
+   "fieldname": "visit_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Visit Type",
+   "options": "\nNew Visit\nFollow-up Visit\nRenewal / TSS Visit\nUpsell Visit",
+   "reqd": 1
+  },
+  {
+   "fieldname": "visit_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Visit Status",
+   "options": "\nMet\nNot Available\nRescheduled\nShop / Office Closed\nWrong Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_basic",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Select an existing Prospect or leave blank to auto-create from Prospect Name",
+   "fieldname": "prospect",
+   "fieldtype": "Link",
+   "label": "Prospect",
+   "options": "Prospect"
+  },
+  {
+   "fieldname": "prospect_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Prospect Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "industry",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Industry / Segment",
+   "options": "Industry Type"
+  },
+  {
+   "fieldname": "lead_source",
+   "fieldtype": "Link",
+   "label": "Lead Source",
+   "options": "UTM Source"
+  },
+  {
+   "fieldname": "location_section",
+   "fieldtype": "Section Break",
+   "label": "Location & Contact Details"
+  },
+  {
+   "fieldname": "area_route",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Area / Route",
+   "options": "Territory"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Link",
+   "label": "State",
+   "options": "Field Sales State Zone"
+  },
+  {
+   "fetch_from": "state.state_zone",
+   "fieldname": "state_zone",
+   "fieldtype": "Data",
+   "label": "State Region / Zone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_contact",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contact_person",
+   "fieldtype": "Data",
+   "label": "Contact Person"
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Data",
+   "label": "Designation"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "meeting_outcome_section",
+   "fieldtype": "Section Break",
+   "label": "Meeting Details & Pipeline Outcome"
+  },
+  {
+   "fieldname": "check_in_time",
+   "fieldtype": "Time",
+   "label": "Check-in Time"
+  },
+  {
+   "fieldname": "check_out_time",
+   "fieldtype": "Time",
+   "label": "Check-out Time"
+  },
+  {
+   "default": "0",
+   "description": "Auto-calculated from Check-in & Check-out times if left at 0",
+   "fieldname": "time_spent_min",
+   "fieldtype": "Int",
+   "label": "Time Spent (min)"
+  },
+  {
+   "default": "0",
+   "fieldname": "demo_given",
+   "fieldtype": "Check",
+   "label": "Demo Given?"
+  },
+  {
+   "fieldname": "column_break_outcome",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "outcome",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Outcome",
+   "options": "Field Sales Outcome"
+  },
+  {
+   "fieldname": "product_discussed",
+   "fieldtype": "Link",
+   "label": "Product / Solution Discussed",
+   "options": "Item"
+  },
+  {
+   "fetch_from": "product_discussed.product_need",
+   "fieldname": "potential_need",
+   "fieldtype": "Data",
+   "label": "Mapped Potential Need",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "qualified_lead",
+   "fieldtype": "Check",
+   "label": "Qualified Lead?"
+  },
+  {
+   "default": "0",
+   "fieldname": "opportunity_progressed",
+   "fieldtype": "Check",
+   "label": "Opportunity Progressed?"
+  },
+  {
+   "fieldname": "opportunity_stage",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Opportunity Stage",
+   "options": "Sales Stage"
+  },
+  {
+   "fieldname": "followup_expense_section",
+   "fieldtype": "Section Break",
+   "label": "Follow-up, Travel & Commercial Values"
+  },
+  {
+   "fieldname": "next_action",
+   "fieldtype": "Data",
+   "label": "Next Action"
+  },
+  {
+   "fieldname": "follow_up_date",
+   "fieldtype": "Date",
+   "label": "Follow-up Date"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "column_break_values",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "km_travelled",
+   "fieldtype": "Float",
+   "label": "Km Travelled",
+   "precision": "2"
+  },
+  {
+   "default": "0",
+   "fieldname": "quote_value",
+   "fieldtype": "Currency",
+   "label": "Quote Value (INR)"
+  },
+  {
+   "default": "0",
+   "fieldname": "order_value",
+   "fieldtype": "Currency",
+   "label": "Order Value (INR)"
+  },
+  {
+   "default": "0",
+   "fieldname": "travel_expense",
+   "fieldtype": "Currency",
+   "label": "Travel & Other Expense (INR)"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "erp_links_section",
+   "fieldtype": "Section Break",
+   "label": "ERPNext Document Links"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "label": "Employee",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "lead",
+   "fieldtype": "Link",
+   "label": "Lead",
+   "options": "Lead"
+  },
+  {
+   "fieldname": "column_break_erp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "opportunity",
+   "fieldtype": "Link",
+   "label": "Opportunity",
+   "options": "Opportunity"
+  },
+  {
+   "fieldname": "quotation",
+   "fieldtype": "Link",
+   "label": "Quotation",
+   "options": "Quotation"
+  },
+  {
+   "fieldname": "sales_order",
+   "fieldtype": "Link",
+   "label": "Sales Order",
+   "options": "Sales Order"
+  },
+  {
+   "fieldname": "expense_claim",
+   "fieldtype": "Link",
+   "label": "Expense Claim",
+   "options": "Expense Claim"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-07 10:56:00.000000",
+ "modified_by": "Administrator",
+ "module": "Field Sales",
+ "name": "Field Visit Log",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "prospect_name,field_executive,visit_date,outcome,visit_status",
+ "sort_field": "visit_date",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "prospect_name"
+}

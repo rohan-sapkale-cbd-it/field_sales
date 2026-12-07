@@ -155,6 +155,28 @@ def get_missing_custom_fields_spec() -> dict[str, list[dict]]:
 				"insert_after": "priority_score",
 			},
 			{
+				"fieldname": "latest_outcome",
+				"label": "Latest Visit Outcome",
+				"fieldtype": "Link",
+				"options": "Field Sales Outcome",
+				"read_only": 1,
+				"insert_after": "latest_stage",
+			},
+			{
+				"fieldname": "is_qualified_lead",
+				"label": "Qualified Lead?",
+				"fieldtype": "Check",
+				"default": "0",
+				"read_only": 1,
+				"insert_after": "latest_outcome",
+			},
+			{
+				"fieldname": "owner_executive",
+				"label": "Owner (Executive)",
+				"fieldtype": "Data",
+				"insert_after": "prospect_owner",
+			},
+			{
 				"fieldname": "utm_source",
 				"label": "Lead Source",
 				"fieldtype": "Link",
@@ -250,6 +272,12 @@ def get_missing_custom_fields_spec() -> dict[str, list[dict]]:
 				"insert_after": "next_action",
 			},
 			{
+				"fieldname": "remarks",
+				"label": "Latest Remarks",
+				"fieldtype": "Small Text",
+				"insert_after": "next_action_date",
+			},
+			{
 				"fieldname": "field_tracking_col",
 				"fieldtype": "Column Break",
 				"insert_after": "next_action_date",
@@ -324,6 +352,12 @@ def get_missing_custom_fields_spec() -> dict[str, list[dict]]:
 				"label": "Next Action Date",
 				"fieldtype": "Date",
 				"insert_after": "next_action",
+			},
+			{
+				"fieldname": "remarks",
+				"label": "Latest Remarks",
+				"fieldtype": "Small Text",
+				"insert_after": "next_action_date",
 			},
 			{
 				"fieldname": "follow_up_alert",

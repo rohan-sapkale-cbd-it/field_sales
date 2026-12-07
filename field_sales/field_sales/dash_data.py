@@ -133,7 +133,8 @@ def on_prospect_validate(doc, method=None):
 	score, tier = compute_priority_score(
 		status=doc.get("status"),
 		latest_stage=doc.get("latest_stage"),
-		is_qualified=(doc.get("status") == "Qualified"),
+		latest_outcome=doc.get("latest_outcome"),
+		is_qualified=bool(cint(doc.get("is_qualified_lead")) or doc.get("status") == "Qualified"),
 		meetings_held=cint(doc.get("meetings_held")),
 		settings=cfg,
 	)
@@ -312,6 +313,7 @@ def get_dash_data(
 			"next_action_date",
 			"follow_up_alert",
 			"prospect_owner",
+			"owner_executive",
 			"total_visits",
 			"meetings_held",
 		],
@@ -517,7 +519,7 @@ def get_dash_data(
 			"next_action": p.next_action,
 			"next_date": str(p.next_action_date) if p.next_action_date else "",
 			"follow_up_alert": p.get("computed_alert"),
-			"owner": p.prospect_owner,
+			"owner": p.get("owner_executive") or p.prospect_owner,
 		}
 		for idx, p in enumerate(open_scored[:10], start=1)
 	]

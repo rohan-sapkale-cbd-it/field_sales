@@ -1,6 +1,6 @@
 {
  "charts": [],
- "content": "[{\"id\":\"fs-header-1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Field Sales — Dash Data & Pipeline</b></span>\",\"col\":12}},{\"id\":\"fs-sc-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Dash Data Report\",\"col\":3}},{\"id\":\"fs-sc-2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Field Sales Settings\",\"col\":3}},{\"id\":\"fs-sc-3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Prospects\",\"col\":3}},{\"id\":\"fs-sc-4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leads\",\"col\":3}},{\"id\":\"fs-spacer\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"fs-card-1\",\"type\":\"card\",\"data\":{\"card_name\":\"Dash Data & Configuration\",\"col\":6}},{\"id\":\"fs-card-2\",\"type\":\"card\",\"data\":{\"card_name\":\"CRM Pipeline & Masters\",\"col\":6}}]",
+ "content": "[{\"id\":\"fs-header-1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Field Sales — Visit Activity & Dash Data</b></span>\",\"col\":12}},{\"id\":\"fs-sc-0\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Field Visit Log\",\"col\":3}},{\"id\":\"fs-sc-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Dash Data Report\",\"col\":3}},{\"id\":\"fs-sc-2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Field Sales Settings\",\"col\":3}},{\"id\":\"fs-sc-3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Prospects\",\"col\":3}},{\"id\":\"fs-spacer\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"fs-card-1\",\"type\":\"card\",\"data\":{\"card_name\":\"Visit Tracking & Dash Data\",\"col\":6}},{\"id\":\"fs-card-2\",\"type\":\"card\",\"data\":{\"card_name\":\"CRM Pipeline & Masters\",\"col\":6}}]",
  "creation": "2026-12-07 10:40:00.000000",
  "custom_blocks": [],
  "docstatus": 0,
@@ -15,11 +15,21 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Dash Data & Configuration",
-   "link_count": 4,
+   "label": "Visit Tracking & Dash Data",
+   "link_count": 5,
    "link_type": "DocType",
    "onboard": 0,
    "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Field Visit Log",
+   "link_count": 0,
+   "link_to": "Field Visit Log",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
   },
   {
    "hidden": 0,
@@ -111,7 +121,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-12-07 10:40:00.000000",
+ "modified": "2026-12-07 10:58:00.000000",
  "modified_by": "Administrator",
  "module": "Field Sales",
  "name": "Field Sales",
@@ -124,6 +134,13 @@
  "roles": [],
  "sequence_id": 12.0,
  "shortcuts": [
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "label": "Field Visit Log",
+   "link_to": "Field Visit Log",
+   "type": "DocType"
+  },
   {
    "color": "Blue",
    "doc_view": "",
@@ -143,13 +160,6 @@
    "doc_view": "List",
    "label": "Prospects",
    "link_to": "Prospect",
-   "type": "DocType"
-  },
-  {
-   "color": "Orange",
-   "doc_view": "List",
-   "label": "Leads",
-   "link_to": "Lead",
    "type": "DocType"
   }
  ],
