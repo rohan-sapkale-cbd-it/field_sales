@@ -1,0 +1,157 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"fs-header-1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Field Sales — Dash Data & Pipeline</b></span>\",\"col\":12}},{\"id\":\"fs-sc-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Dash Data Report\",\"col\":3}},{\"id\":\"fs-sc-2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Field Sales Settings\",\"col\":3}},{\"id\":\"fs-sc-3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Prospects\",\"col\":3}},{\"id\":\"fs-sc-4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leads\",\"col\":3}},{\"id\":\"fs-spacer\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"fs-card-1\",\"type\":\"card\",\"data\":{\"card_name\":\"Dash Data & Configuration\",\"col\":6}},{\"id\":\"fs-card-2\",\"type\":\"card\",\"data\":{\"card_name\":\"CRM Pipeline & Masters\",\"col\":6}}]",
+ "creation": "2026-12-07 10:40:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "crm",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Field Sales",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Dash Data & Configuration",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Field Sales Dash Data",
+   "link_count": 0,
+   "link_to": "Field Sales Dash Data",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Field Sales Settings",
+   "link_count": 0,
+   "link_to": "Field Sales Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Field Sales Outcome",
+   "link_count": 0,
+   "link_to": "Field Sales Outcome",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Field Sales State Zone",
+   "link_count": 0,
+   "link_to": "Field Sales State Zone",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "CRM Pipeline & Masters",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Prospect",
+   "link_count": 0,
+   "link_to": "Prospect",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Lead",
+   "link_count": 0,
+   "link_to": "Lead",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Opportunity",
+   "link_count": 0,
+   "link_to": "Opportunity",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Stage",
+   "link_count": 0,
+   "link_to": "Sales Stage",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-07 10:40:00.000000",
+ "modified_by": "Administrator",
+ "module": "Field Sales",
+ "name": "Field Sales",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "restrict_to_domain": "",
+ "roles": [],
+ "sequence_id": 12.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "",
+   "label": "Dash Data Report",
+   "link_to": "Field Sales Dash Data",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Field Sales Settings",
+   "link_to": "Field Sales Settings",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Prospects",
+   "link_to": "Prospect",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Leads",
+   "link_to": "Lead",
+   "type": "DocType"
+  }
+ ],
+ "title": "Field Sales"
+}

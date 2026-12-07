@@ -1,0 +1,283 @@
+{
+ "actions": [],
+ "creation": "2026-12-07 10:35:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "reporting_period_section",
+  "report_start_date",
+  "report_end_date",
+  "as_of_date_override",
+  "effective_as_of_date",
+  "column_break_team",
+  "reporting_manager",
+  "territory",
+  "partner_team_name",
+  "team_size",
+  "weekly_off_day",
+  "executives_section",
+  "executives",
+  "daily_targets_section",
+  "target_visits_attempted",
+  "target_meetings_held",
+  "target_qualified_leads",
+  "column_break_targets",
+  "target_opps_progressed",
+  "target_followups_scheduled",
+  "priority_rules_section",
+  "high_priority_min_score",
+  "medium_priority_min_score",
+  "column_break_rules",
+  "qualified_lead_points",
+  "points_per_met_visit",
+  "max_met_visit_points",
+  "period_summary_section",
+  "working_days",
+  "period_target_attempted",
+  "period_target_met",
+  "column_break_summary",
+  "period_target_qualified",
+  "period_target_opps_progressed",
+  "period_target_followups"
+ ],
+ "fields": [
+  {
+   "fieldname": "reporting_period_section",
+   "fieldtype": "Section Break",
+   "label": "1. Reporting Period & Team"
+  },
+  {
+   "fieldname": "report_start_date",
+   "fieldtype": "Date",
+   "label": "Report Start Date (Day 1 of 30 Days)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "report_end_date",
+   "fieldtype": "Date",
+   "label": "Report End Date (Start + 29 Days)",
+   "read_only": 1
+  },
+  {
+   "description": "Leave blank to use today's date for follow-up alerts",
+   "fieldname": "as_of_date_override",
+   "fieldtype": "Date",
+   "label": "As-of Date Override"
+  },
+  {
+   "fieldname": "effective_as_of_date",
+   "fieldtype": "Date",
+   "label": "Effective As-of Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_team",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Mr. Santosh Wadode",
+   "fieldname": "reporting_manager",
+   "fieldtype": "Data",
+   "label": "Reporting Manager"
+  },
+  {
+   "fieldname": "territory",
+   "fieldtype": "Link",
+   "label": "Territory",
+   "options": "Territory"
+  },
+  {
+   "default": "Tally Field Sales Team",
+   "fieldname": "partner_team_name",
+   "fieldtype": "Data",
+   "label": "Partner / Team"
+  },
+  {
+   "default": "0",
+   "fieldname": "team_size",
+   "fieldtype": "Int",
+   "label": "Team Size (Active Executives)",
+   "read_only": 1
+  },
+  {
+   "default": "1 - Sunday",
+   "fieldname": "weekly_off_day",
+   "fieldtype": "Select",
+   "label": "Weekly-off Day",
+   "options": "1 - Sunday\n2 - Monday\n3 - Tuesday\n4 - Wednesday\n5 - Thursday\n6 - Friday\n7 - Saturday"
+  },
+  {
+   "fieldname": "executives_section",
+   "fieldtype": "Section Break",
+   "label": "Team Executives"
+  },
+  {
+   "fieldname": "executives",
+   "fieldtype": "Table",
+   "label": "Executives",
+   "options": "Field Sales Executive"
+  },
+  {
+   "fieldname": "daily_targets_section",
+   "fieldtype": "Section Break",
+   "label": "2. Daily Targets per Consultant"
+  },
+  {
+   "default": "8",
+   "fieldname": "target_visits_attempted",
+   "fieldtype": "Int",
+   "label": "Visits Attempted (Daily)"
+  },
+  {
+   "default": "6",
+   "fieldname": "target_meetings_held",
+   "fieldtype": "Int",
+   "label": "Meetings Held (Daily)"
+  },
+  {
+   "default": "3",
+   "fieldname": "target_qualified_leads",
+   "fieldtype": "Int",
+   "label": "Qualified Leads (Daily)"
+  },
+  {
+   "fieldname": "column_break_targets",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "2",
+   "fieldname": "target_opps_progressed",
+   "fieldtype": "Int",
+   "label": "Opportunities Progressed (Daily)"
+  },
+  {
+   "default": "5",
+   "fieldname": "target_followups_scheduled",
+   "fieldtype": "Int",
+   "label": "Follow-ups Scheduled (Daily)"
+  },
+  {
+   "fieldname": "priority_rules_section",
+   "fieldtype": "Section Break",
+   "label": "3. Automatic Priority Rules"
+  },
+  {
+   "default": "60",
+   "fieldname": "high_priority_min_score",
+   "fieldtype": "Int",
+   "label": "High Priority Min Score"
+  },
+  {
+   "default": "25",
+   "fieldname": "medium_priority_min_score",
+   "fieldtype": "Int",
+   "label": "Medium Priority Min Score"
+  },
+  {
+   "fieldname": "column_break_rules",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "10",
+   "fieldname": "qualified_lead_points",
+   "fieldtype": "Int",
+   "label": "Qualified Lead Bonus Points"
+  },
+  {
+   "default": "2",
+   "fieldname": "points_per_met_visit",
+   "fieldtype": "Int",
+   "label": "Points per Connected Visit"
+  },
+  {
+   "default": "10",
+   "fieldname": "max_met_visit_points",
+   "fieldtype": "Int",
+   "label": "Max Connected Visit Points"
+  },
+  {
+   "fieldname": "period_summary_section",
+   "fieldtype": "Section Break",
+   "label": "4. Period Target Totals (Auto-Calculated)"
+  },
+  {
+   "default": "0",
+   "fieldname": "working_days",
+   "fieldtype": "Int",
+   "label": "Working Days in Period",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "period_target_attempted",
+   "fieldtype": "Int",
+   "label": "Period Target (Visits Attempted)",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "period_target_met",
+   "fieldtype": "Int",
+   "label": "Period Target (Meetings Held)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_summary",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "period_target_qualified",
+   "fieldtype": "Int",
+   "label": "Period Target (Qualified Leads)",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "period_target_opps_progressed",
+   "fieldtype": "Int",
+   "label": "Period Target (Opps Progressed)",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "period_target_followups",
+   "fieldtype": "Int",
+   "label": "Period Target (Follow-ups Scheduled)",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-07 10:35:00.000000",
+ "modified_by": "Administrator",
+ "module": "Field Sales",
+ "name": "Field Sales Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Sales Manager",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Sales User"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
